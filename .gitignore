@@ -1,0 +1,20 @@
+# Sistema Windows
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# macOS
+.DS_Store
+.AppleDouble
+
+# Pasta de fotos brutas/originais (arquivos pesados não usados no site)
+foto/
+
+# Arquivos temporários
+*.tmp
+*.log
+*.bak
+
+# Editor
+.vscode/
+.idea/

@@ -9,11 +9,11 @@
         content="Mais que música, uma experiência para os sentidos. Conheça o universo de Juliete Vieira.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <!-- Fonts: Pinyon Script for elegance, Montserrat for modern clean body -->
     <link
         href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;1,6..96,400&family=Montserrat:wght@300;400;500;600&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
 </head>
 
 <body>
@@ -28,10 +28,18 @@
     <!-- NAVBAR -->
     <nav class="navbar">
         <a href="#home" class="nav-logo">JV</a>
-        <ul class="nav-links">
-            <li><a href="#sobre">Sobre</a></li>
-            <li><a href="#servicos">Serviços</a></li>
-            <li><a href="#contato">Contato</a></li>
+
+        <!-- Botão hambúrguer (mobile) -->
+        <button class="nav-hamburger" id="navHamburger" aria-label="Abrir menu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#sobre" class="nav-close-link">Sobre</a></li>
+            <li><a href="#servicos" class="nav-close-link">Serviços</a></li>
+            <li><a href="#contato" class="nav-close-link">Contato</a></li>
             <li class="nav-divider"></li>
             <li><a href="https://wa.me/5521976255597" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"
                     class="nav-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"
@@ -46,19 +54,19 @@
                             d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
                     </svg></a></li>
             <li class="nav-cta-item"><a href="https://wa.me/5521976255597" target="_blank"
-                    class="btn-cta-nav">Orçamento</a></li>
+                    class="btn-cta-nav nav-close-link">Orçamento</a></li>
         </ul>
     </nav>
 
     <header class="hero" id="home">
-        <img src="img/hero.png" alt="Juliete Vieira" class="hero-bg-img">
+        <img src="img/hero.webp" alt="Juliete Vieira" class="hero-bg-img" loading="eager">
         <div class="hero-overlay"></div>
         <div class="hero-content reveal">
             <h1 class="logo-text">Juliete Vieira</h1>
             <p class="hero-subtitle">Mais que música, uma experiência para os sentidos. Conheça meu universo.</p>
             <div class="hero-actions">
-                <a href="https://wa.me/5521976255597" target="_blank" class="btn-cta-primary">Contratar para o seu
-                    Evento</a>
+                <a href="https://wa.me/5521976255597" target="_blank" class="btn-cta-primary">Contratar para o seu Evento</a>
+                <a href="#sobre" class="btn-cta-ghost">Conheça meu trabalho</a>
             </div>
             <a href="#sobre" class="scroll-down-btn">
                 <span></span>
@@ -72,10 +80,10 @@
             <h2 class="section-title">Sobre mim</h2>
             <div class="about-flex">
                 <div class="about-image-wrapper">
-                    <img src="img/sobremim.png" alt="Juliete Vieira no estúdio" class="about-img parallax-img">
+                    <img src="img/sobremim.webp" alt="Juliete Vieira no estúdio" class="about-img parallax-img" loading="lazy">
                 </div>
                 <div class="about-text">
-                    <span class="quote-mark">“</span>
+                    <span class="quote-mark">"</span>
                     <p>A música sempre foi muito forte na minha vida. Sempre senti que ela toca a alma de uma forma que
                         não se explica. Cantar é como voar... é como atingir lugares que não é possível acessar com os
                         olhos.</p>
@@ -92,7 +100,7 @@
 
                 <!-- Service Card 1 -->
                 <div class="service-card reveal fade-up" style="transition-delay: 100ms;">
-                    <div class="card-bg" style="background-image: url('img/vozeviolao.png');"></div>
+                    <div class="card-bg" style="background-image: url('img/vozeviolao.webp');"></div>
                     <div class="card-overlay"></div>
                     <div class="card-content">
                         <h3>Voz e Violão</h3>
@@ -104,7 +112,7 @@
 
                 <!-- Service Card 2 -->
                 <div class="service-card reveal fade-up" style="transition-delay: 200ms;">
-                    <div class="card-bg" style="background-image: url('img/banda.png');"></div>
+                    <div class="card-bg" style="background-image: url('img/banda.webp');"></div>
                     <div class="card-overlay"></div>
                     <div class="card-content">
                         <h3>Banda Completa</h3>
@@ -115,7 +123,7 @@
 
                 <!-- Service Card 3 -->
                 <div class="service-card reveal fade-up" style="transition-delay: 300ms;">
-                    <div class="card-bg" style="background-image: url('img/personalizado.png');"></div>
+                    <div class="card-bg" style="background-image: url('img/personalizado.webp');"></div>
                     <div class="card-overlay"></div>
                     <div class="card-content">
                         <h3>Formatos Personalizados</h3>
@@ -124,27 +132,6 @@
                     </div>
                 </div>
 
-            </div>
-        </div>
-    </section>
-
-    <!-- DEPOIMENTOS SECTION -->
-    <section class="testimonials" id="depoimentos">
-        <div class="container reveal fade-up">
-            <h2 class="section-title">O Que Dizem</h2>
-            <div class="testimonials-grid">
-                <div class="testimonial-card">
-                    <span class="quote-icon">“</span>
-                    <p>"A voz da Juliete trouxe uma emoção indescritível para o nosso casamento. Foi o momento mais
-                        mágico da noite, todos os convidados ficaram arrepiados!"</p>
-                    <h4 class="testimonial-author">- Mariana & Lucas (Casamento)</h4>
-                </div>
-                <div class="testimonial-card">
-                    <span class="quote-icon">“</span>
-                    <p>"Profissionalismo impecável e uma presença de palco incrível. A banda animou nosso evento
-                        corporativo do início ao fim com muita elegância."</p>
-                    <h4 class="testimonial-author">- Empresa Parceira (Evento Corporativo)</h4>
-                </div>
             </div>
         </div>
     </section>
@@ -159,12 +146,11 @@
                         Nova e Jazz para recepções, aos grandes sucessos do Pop, Soul e MPB para momentos de celebração.
                     </p>
                     <ul class="repertoire-list">
-                        <li><strong>Recepção & Jantar:</strong> MPB, Bossa Nova, Acústicas, Pop etc...</li>
-                        <li><strong>Festa & Celebração:</strong> mistura clássicos brasileiros (MPB, Samba, Sertanejo)
+                        <li><strong>Recepção &amp; Jantar:</strong> MPB, Bossa Nova, Acústicas, Pop etc...</li>
+                        <li><strong>Festa &amp; Celebração:</strong> mistura clássicos brasileiros (MPB, Samba, Sertanejo)
                             com hits (Pop, Disco).</li>
                     </ul>
-                    <a href="https://open.spotify.com/intl-pt/artist/4XqunN0YyK6q809GfFw14e" target="_blank"
-                        class="btn-cta-secondary">Ouvir Referências no Spotify</a>
+                    <a href="https://wa.me/5521976255597" target="_blank" class="btn-cta-secondary">Falar sobre o meu evento</a>
                 </div>
                 <div class="repertoire-visual">
                     <div class="vinyl-record">
@@ -179,12 +165,12 @@
     <section class="video-showcase" id="video">
         <div class="container reveal fade-up">
             <h2 class="section-title">Em Cena</h2>
+            <p class="video-lead">Veja como é uma apresentação ao vivo.</p>
         </div>
         <div class="showcase-wrapper">
             <video class="showcase-video" autoplay loop muted playsinline controls>
                 <source src="img/cena.mp4" type="video/mp4">
             </video>
-            <!-- Overlay para suavizar as cores do clipe -->
             <div class="showcase-overlay"></div>
         </div>
     </section>
@@ -192,19 +178,17 @@
     <!-- CONTACT / FOOTER -->
     <footer class="contact-section" id="contato">
         <div class="container contact-content reveal fade-up">
-            <h2>“Tem um projeto musical ou uma ideia que merece ganhar vida? Entre em contato e vamos criar algo
-                especial juntos.”</h2>
+            <h2>"Tem um projeto musical ou uma ideia que merece ganhar vida? Entre em contato e vamos criar algo
+                especial juntos."</h2>
 
             <div class="footer-details">
-                <h1 class="logo-text-small">Juliete Vieira</h1>
+                <p class="logo-text-small">Juliete Vieira</p>
                 <a href="mailto:contato@julietevieira.com">contato@julietevieira.com</a>
                 <a href="tel:+5521976255597">(21) 96725-5597</a>
-                <p>@eujulietevieira</p>
                 <div class="social-links">
                     <a href="https://instagram.com/eujulietevieira" target="_blank" rel="noopener noreferrer">Instagram</a>
-                    <a href="https://www.youtube.com/@eujulietevieira" target="_blank" rel="noopener noreferrer">YouTube</a>
-                    <a href="https://open.spotify.com/intl-pt/artist/4XqunN0YyK6q809GfFw14e" target="_blank" rel="noopener noreferrer">Spotify</a>
                 </div>
+                <p class="footer-copy">&copy; <span id="footerYear"></span> Juliete Vieira. Todos os direitos reservados.</p>
             </div>
         </div>
     </footer>
