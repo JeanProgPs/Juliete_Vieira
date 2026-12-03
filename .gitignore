@@ -13,6 +13,10 @@ foto/
 # Imagens originais (substituídas por .webp)
 img/*.png
 
+# Exceto favicons
+!img/favicon-32.png
+!img/apple-touch-icon.png
+
 # Arquivos temporários
 *.tmp
 *.log
